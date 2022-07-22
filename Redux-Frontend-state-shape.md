@@ -29,6 +29,14 @@ store = {
         users: {normalizedUserData},
         events: {normalizedEventData},
         optionalOrderedList: []
-        }
+        },
+    members: {
+        memberId: {
+            memberData,
+            user: {userData},
+            group: {groupData}
+        },
+        optionalOrderedList: []
+        },
 }
 ```
