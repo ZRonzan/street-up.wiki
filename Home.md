@@ -1,6 +1,6 @@
-# Welcome to the aA-Meetup-clone wiki!
+# Welcome to the Street-Up wiki!
 
-please follow the below links to read about this application:
+This is a partial clone of the [Meetup website](https://www.meetup.com/) please follow the below links to read about this application:
 
 - [Backend API endpoints](https://github.com/ZRonzan/aA-Meetup-clone/wiki/Backend-API-endpoints)
 - [Backend Database Schema](https://github.com/ZRonzan/aA-Meetup-clone/wiki/Backend-Database-Schema)
