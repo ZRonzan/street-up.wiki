@@ -10,16 +10,15 @@ store = {
     events: {
         eventId: {
             eventData,
-            groupId: "groupType string", //this is categoryId in the db schema image
-            user: {user who is hosting event},
+            groupId: "groupType string", //this is groupId in the db schema image
             venue: {
                 venueData
             }
         optionalOrderedList: []
         },
-    rsvps: {
-        rsvpId: {
-            rsvpData,
+    attendees: {
+        attendeeId: {
+            attendeeData,
             user: {userData},
             event: {eventData}
         },
