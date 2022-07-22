@@ -10,7 +10,7 @@ store = {
     events: {
         eventId: {
             eventData,
-            groupId: "groupType string", //this is groupId in the db schema image
+            groupId, //this is groupId in the db schema image
             venue: {
                 venueData
             }
