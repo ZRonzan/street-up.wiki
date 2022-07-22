@@ -4,7 +4,9 @@ Below is the redux state shape for this application:
 
 ```js
 store = {
-    session: {},
+    session: {
+        user: {}
+    },
     events: {
         eventId: {
             eventData,
