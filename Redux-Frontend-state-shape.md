@@ -5,38 +5,72 @@ Below is the redux state shape for this application:
 ```js
 store = {
     session: {
-        user: {}
+        user: {
+            id:
+            firstName:
+            lastname:
+            email:
+        }
+    },
+    groups: {
+        groupsList: {},
+        groupDetails: {
+            id: ,
+            organizerId: ,
+            name: ,
+            about: ,
+            type: ,
+            'private': ,
+            city: ,
+            state: ,
+            createdAt: ,
+            updatedAt: ,
+            images: [],
+            Organizer: {
+                id: 1,
+                firstName: 'Demo',
+                lastName: 'User'
+            },
+            numMembers: 1
+         },
+         userGroups: {}
     },
     events: {
-        eventId: {
-            eventData,
-            groupId, //this is groupId in the db schema image
-            venue: {
-                venueData
+        eventsList: {},
+        eventDetails: {
+          id: ,
+          venueId: ,
+          groupId: ,
+          name: '',
+          description: '',
+          type: ,
+          capacity: ,
+          price: ,
+          startDate: ,
+          endDate: ,
+          Group: {
+            id: ,
+            name: ,
+            'private': ,
+            city: ,
+            state: 
+          },
+          Venue: {
+            id: ,
+            address: ,
+            city: ,
+            state: ,
+            lat: ,
+            lng: 
+          },
+          previewImage: [
+            {
+              imageUrl: 
             }
-        optionalOrderedList: []
+          ],
+          numAttending: 1
         },
-    attendees: {
-        attendeeId: {
-            attendeeData,
-            user: {userData},
-            event: {eventData}
-        },
-        optionalOrderedList: []
-        },
-    groups: {
-        normalizedGroupData,
-        users: {normalizedUserData},
-        events: {normalizedEventData},
-        optionalOrderedList: []
-        },
-    members: {
-        memberId: {
-            memberData,
-            user: {userData},
-            group: {groupData}
-        },
-        optionalOrderedList: []
-        },
+        userEvents: {}
+     }
 }
 ```
